@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<loin:LevelOfInformationNeed
+  xmlns:loin="https://iso.org/2024/LOIN"
+  xmlns:dt="https://standards.iso.org/iso/23387/ed-2/en/"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+  <Specification
+    name="CCR OAE - Viga (Superestrutura)"
+    dt:GUID="f17fb680-af14-4dc6-af8d-a847226db651">
+
+    <Prerequisites dt:GUID="785da669-dc6b-4825-a5a0-d02d1134be09">
+
+      <Purpose dt:GUID="19950a40-d567-4b99-b25a-c8f731c9e073">
+        <Name language="pt">EXE - Executivo</Name>
+      </Purpose>
+
+      <InformationDeliveryMilestone
+        Date="2026-04-09T08:00:00"
+        dt:GUID="2e0fa48b-6232-41ab-b3cf-4e951669c062">
+        <Name language="pt">Handover Técnico</Name>
+      </InformationDeliveryMilestone>
+
+      <ProvidingActor
+        dt:GUID="3b6319c7-8b8e-4de1-933e-08af6a6b96d8"
+        firstName="Projetista"
+        lastName="Estrutural">
+        <Role language="pt">Projetista de Estruturas</Role>
+        <EMailAddress>projetista@empresa.com</EMailAddress>
+      </ProvidingActor>
+
+      <ReceivingActor
+        dt:GUID="337678b6-588b-4f9b-8b2a-5213f9479ea4"
+        firstName="Fiscal"
+        lastName="CCR">
+        <Role language="pt">Fiscal CCR</Role>
+        <EMailAddress>fiscal@ccr.com.br</EMailAddress>
+      </ReceivingActor>
+
+    </Prerequisites>
+
+    <SpecificationPerObjectType
+      dt:GUID="a7357c99-2f0c-49dd-8693-dbafebc5262f"
+      dateOfCreation="2026-04-09T08:00:00-03:00">
+
+      <dt:Name language="pt">Viga (Superestrutura)</dt:Name>
+      <dt:Definition language="pt">Requisitos de informação para vigas em Obra de Arte Especial (OAE), conforme Matriz de Informação CCR REV01.</dt:Definition>
+
+      <ObjectType
+        dt:GUID="d89b6dab-ab10-446b-bfda-da74e7e7eaf5"
+        dateOfCreation="2026-04-09T08:00:00-03:00">
+        <dt:Name language="pt">IfcBeam</dt:Name>
+        <dt:ReferenceDocumentRef
+          dt:referenceURI="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBeam"/>
+      </ObjectType>
+
+      <AlphanumericalInformation dt:GUID="3447c4e1-f4bc-49e4-bb00-c1187ae5308e">
+
+        <Property dt:GUID="c2167dda-3d64-4cf4-bc6c-8e9bc92b7b64" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_FaseProjeto</dt:Name>
+          <dt:DataType name="STRING"/>
+        </Property>
+        <Property dt:GUID="8449db36-b444-407a-9238-d89cc3f29db7" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_NomeObjeto</dt:Name>
+          <dt:DataType name="STRING"/>
+        </Property>
+        <Property dt:GUID="3d830218-b5b7-4777-9eb7-c1f33a56ba92" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_Disciplina</dt:Name>
+          <dt:DataType name="STRING"/>
+        </Property>
+        <Property dt:GUID="f2a84bed-a81f-40b7-8513-426452ccf77d" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_Situacao</dt:Name>
+          <dt:DataType name="STRING"/>
+        </Property>
+        <Property dt:GUID="ec99bc26-78da-4e7e-b628-30faeee20483" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_Nivel</dt:Name>
+          <dt:DataType name="STRING"/>
+        </Property>
+        <Property dt:GUID="d0d4dc0d-2687-44c2-a065-ebd30ccee263" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_Comprimento</dt:Name>
+          <dt:DataType name="REAL"><dt:MinInclusive value="0.0"/></dt:DataType>
+        </Property>
+        <Property dt:GUID="2c7f29b4-31d0-4c87-b3b2-30675841a02d" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_Largura</dt:Name>
+          <dt:DataType name="REAL"><dt:MinInclusive value="0.0"/></dt:DataType>
+        </Property>
+        <Property dt:GUID="b1534251-3640-4ce4-ab58-7764e1a3abc8" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_Altura</dt:Name>
+          <dt:DataType name="REAL"><dt:MinInclusive value="0.0"/></dt:DataType>
+        </Property>
+        <Property dt:GUID="df051cc2-fcb1-4a94-8445-0bf1e8ceb7f5" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_Area</dt:Name>
+          <dt:DataType name="REAL"><dt:MinInclusive value="0.0"/></dt:DataType>
+        </Property>
+        <Property dt:GUID="0892657c-9bcf-485a-913f-92cc5347f49c" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_Volume</dt:Name>
+          <dt:DataType name="REAL"><dt:MinInclusive value="0.0"/></dt:DataType>
+        </Property>
+        <Property dt:GUID="06b144d2-817e-4aac-a584-126bf336f2c3" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_Diametro</dt:Name>
+          <dt:DataType name="REAL"><dt:MinInclusive value="0.0"/></dt:DataType>
+        </Property>
+        <Property dt:GUID="be1c0443-de2c-4ea2-81ee-db051f39e352" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_Alma</dt:Name>
+          <dt:DataType name="REAL"><dt:MinInclusive value="0.0"/></dt:DataType>
+        </Property>
+        <Property dt:GUID="8fbfa7d8-fb02-438a-91d6-d9101279cf17" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_InclinacaoLong</dt:Name>
+          <dt:DataType name="REAL"><dt:MinInclusive value="0.0"/></dt:DataType>
+        </Property>
+        <Property dt:GUID="653a59fe-2606-4e07-adc4-ca455ea19afe" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_InclinacaoTransv</dt:Name>
+          <dt:DataType name="REAL"><dt:MinInclusive value="0.0"/></dt:DataType>
+        </Property>
+        <Property dt:GUID="70154939-3aa7-4666-a15b-ad886fd7c6ba" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_PesoTotal</dt:Name>
+          <dt:DataType name="REAL"><dt:MinInclusive value="0.0"/></dt:DataType>
+        </Property>
+        <Property dt:GUID="e84eb11f-75d4-484b-919c-e7d8b561af8e" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_TaxaAco</dt:Name>
+          <dt:DataType name="REAL"><dt:MinInclusive value="0.0"/></dt:DataType>
+        </Property>
+        <Property dt:GUID="034f6918-d170-40ea-83a8-4945a062e1b5" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_CotaInicio</dt:Name>
+          <dt:DataType name="REAL"><dt:MinInclusive value="0.0"/></dt:DataType>
+        </Property>
+        <Property dt:GUID="192a8355-eba4-48d9-88db-0f7f1508dad6" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_CotaFim</dt:Name>
+          <dt:DataType name="REAL"><dt:MinInclusive value="0.0"/></dt:DataType>
+        </Property>
+        <Property dt:GUID="5c8949fe-b048-4a70-9066-7cbb33229e04" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_CotaFundo</dt:Name>
+          <dt:DataType name="REAL"><dt:MinInclusive value="0.0"/></dt:DataType>
+        </Property>
+        <Property dt:GUID="2ce37c76-5ebd-4f10-8311-f670c6162175" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_CotaArrasamento</dt:Name>
+          <dt:DataType name="REAL"><dt:MinInclusive value="0.0"/></dt:DataType>
+        </Property>
+        <Property dt:GUID="acd10586-9927-43e3-a82e-24c99aa54af2" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_CotaTopo</dt:Name>
+          <dt:DataType name="REAL"><dt:MinInclusive value="0.0"/></dt:DataType>
+        </Property>
+        <Property dt:GUID="8ae4db0b-d225-4c66-935e-fe30b5022579" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_CoordenadaEixoX</dt:Name>
+          <dt:DataType name="REAL"><dt:MinInclusive value="0.0"/></dt:DataType>
+        </Property>
+        <Property dt:GUID="1824ffb2-ac21-4555-b5e4-1876068f2066" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_CoordenadaEixoY</dt:Name>
+          <dt:DataType name="REAL"><dt:MinInclusive value="0.0"/></dt:DataType>
+        </Property>
+        <Property dt:GUID="fef8e379-1a4f-4d69-80ac-cc98bfddb3ac" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_CoordenadaEixoZ</dt:Name>
+          <dt:DataType name="REAL"><dt:MinInclusive value="0.0"/></dt:DataType>
+        </Property>
+        <Property dt:GUID="6ee1c9a9-1eb8-4953-b31c-bead22372217" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_ResistênciaMPa</dt:Name>
+          <dt:DataType name="STRING"/>
+        </Property>
+        <Property dt:GUID="cef33229-dd54-440c-9419-3773f1525e9a" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_ClasseAco</dt:Name>
+          <dt:DataType name="STRING"/>
+        </Property>
+        <Property dt:GUID="f672d76b-e6a2-45b8-b8d8-421534ad76d6" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_Cobrimento</dt:Name>
+          <dt:DataType name="REAL"><dt:MinInclusive value="0.0"/></dt:DataType>
+        </Property>
+        <Property dt:GUID="7c252dc0-e674-483c-bf6f-bfc6a52a6ce9" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_Material</dt:Name>
+          <dt:DataType name="STRING"/>
+        </Property>
+        <Property dt:GUID="d8f5f417-368e-44e1-b8d8-4700cb39e383" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_ContraFlecha</dt:Name>
+          <dt:DataType name="REAL"><dt:MinInclusive value="0.0"/></dt:DataType>
+        </Property>
+        <Property dt:GUID="05469916-a0eb-4bad-b1cf-e418e0d01d78" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_CapacidadeCarga</dt:Name>
+          <dt:DataType name="REAL"><dt:MinInclusive value="0.0"/></dt:DataType>
+        </Property>
+        <Property dt:GUID="c971dc21-09cc-4dbf-a73d-a18f9eefefc0" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_MódulodeResiliência</dt:Name>
+          <dt:DataType name="STRING"/>
+        </Property>
+        <Property dt:GUID="628fde45-0daf-4708-9339-9a827ac63434" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_ClasseAgressividade</dt:Name>
+          <dt:DataType name="STRING"/>
+        </Property>
+        <Property dt:GUID="8f64d607-15ea-455b-ae30-f2bb05310ae0" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_Unidade</dt:Name>
+          <dt:DataType name="STRING"/>
+        </Property>
+        <Property dt:GUID="15aa45bf-fff6-4c5e-a07e-a192a2a7c7be" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_SAP</dt:Name>
+          <dt:DataType name="STRING"/>
+        </Property>
+        <Property dt:GUID="cea8db81-b07d-4911-8095-c5d66dfd42e7" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_DescricaoSAP</dt:Name>
+          <dt:DataType name="STRING"/>
+        </Property>
+        <Property dt:GUID="448c0320-d145-43af-b35a-df42ffc1e31f" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_Quantidade</dt:Name>
+          <dt:DataType name="REAL"><dt:MinInclusive value="0.0"/></dt:DataType>
+        </Property>
+        <Property dt:GUID="7ec4b5b9-8d51-405e-9484-acc37cb980eb" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_CustoUnitario</dt:Name>
+          <dt:DataType name="REAL"><dt:MinInclusive value="0.0"/></dt:DataType>
+        </Property>
+        <Property dt:GUID="411d2a6e-c8a7-468d-a666-a117d96f3104" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_Planejamento</dt:Name>
+          <dt:DataType name="STRING"/>
+        </Property>
+        <Property dt:GUID="a38b46c2-5c90-4c70-b14a-583dfdeb940f" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_EAP</dt:Name>
+          <dt:DataType name="STRING"/>
+        </Property>
+        <Property dt:GUID="a8b22d60-aa78-4d99-bfa6-aee31b9240d4" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_MarcoInicio</dt:Name>
+          <dt:DataType name="STRING"/>
+        </Property>
+        <Property dt:GUID="e07a3251-4b53-4cbf-b99e-40eb065bdfe3" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_MarcoFim</dt:Name>
+          <dt:DataType name="STRING"/>
+        </Property>
+        <Property dt:GUID="7cbc0723-c82b-4839-861c-d76aee770b06" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_PorcentagemExecucao</dt:Name>
+          <dt:DataType name="REAL"><dt:MinInclusive value="0.0"/></dt:DataType>
+        </Property>
+        <Property dt:GUID="043bee35-e332-4fa2-b496-550bb7a301de" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_LocalizacaoObra</dt:Name>
+          <dt:DataType name="STRING"/>
+        </Property>
+        <Property dt:GUID="9fbea15c-e86f-45c7-b5b1-c8130f7d0a66" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_LiberacaoATO</dt:Name>
+          <dt:DataType name="STRING"/>
+        </Property>
+        <Property dt:GUID="180e52f9-4778-4998-8bec-6a4fd2c9d470" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_Modelo</dt:Name>
+          <dt:DataType name="STRING"/>
+        </Property>
+        <Property dt:GUID="23ce2f09-0ba2-4ba0-bdf9-5d521ce15b73" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_Fabricante</dt:Name>
+          <dt:DataType name="STRING"/>
+        </Property>
+        <Property dt:GUID="2560e46e-4a45-4147-b705-e412aec11be6" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_Certificados</dt:Name>
+          <dt:DataType name="STRING"/>
+        </Property>
+        <Property dt:GUID="65d7e91d-765e-4959-82b6-ad25801fec6d" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_ManutencaoCorretiva</dt:Name>
+          <dt:DataType name="STRING"/>
+        </Property>
+        <Property dt:GUID="9132ac0c-ed73-4612-9425-ec67fa5a80d7" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_ManutencaoPreventivaProxima</dt:Name>
+          <dt:DataType name="STRING"/>
+        </Property>
+        <Property dt:GUID="85093ec1-946b-4dac-a467-6fb9e30d6cc6" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_ManutencaoPreventivaRealizada</dt:Name>
+          <dt:DataType name="REAL"><dt:MinInclusive value="0.0"/></dt:DataType>
+        </Property>
+        <Property dt:GUID="7dc2cac9-6899-4079-9b52-08d8c68526e0" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_ExpectativaVidaUtil</dt:Name>
+          <dt:DataType name="STRING"/>
+        </Property>
+        <Property dt:GUID="29b7233f-669c-4c10-9897-74434b14e817" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_Defeito</dt:Name>
+          <dt:DataType name="STRING"/>
+        </Property>
+        <Property dt:GUID="d6d36105-f0f7-4b02-bc0b-c48075f7562e" dateOfCreation="2026-04-09T08:00:00-03:00">
+          <dt:Name language="pt">CCR_Garantia</dt:Name>
+          <dt:DataType name="STRING"/>
+        </Property>
+
+        <GroupsOfProperties>
+          <GroupOfProperties dt:GUID="a9a0beb1-b03a-4e8e-97b9-a508ba22f12d" dateOfCreation="2026-04-09T08:00:00-03:00">
+            <dt:Name language="pt">A_Dados Projeto</dt:Name>
+          <dt:HasPropertyRef dt:GUID="c2167dda-3d64-4cf4-bc6c-8e9bc92b7b64"/>
+          </GroupOfProperties>
+          <GroupOfProperties dt:GUID="9a527170-c3ae-48c4-991c-50fbdfca28d8" dateOfCreation="2026-04-09T08:00:00-03:00">
+            <dt:Name language="pt">B_Info Objetos</dt:Name>
+          <dt:HasPropertyRef dt:GUID="8449db36-b444-407a-9238-d89cc3f29db7"/>
+          <dt:HasPropertyRef dt:GUID="3d830218-b5b7-4777-9eb7-c1f33a56ba92"/>
+          <dt:HasPropertyRef dt:GUID="f2a84bed-a81f-40b7-8513-426452ccf77d"/>
+          <dt:HasPropertyRef dt:GUID="ec99bc26-78da-4e7e-b628-30faeee20483"/>
+          </GroupOfProperties>
+          <GroupOfProperties dt:GUID="a30cb1dd-009d-48b8-bcff-f0febd41d05e" dateOfCreation="2026-04-09T08:00:00-03:00">
+            <dt:Name language="pt">C_Propriedade Objetos</dt:Name>
+          <dt:HasPropertyRef dt:GUID="d0d4dc0d-2687-44c2-a065-ebd30ccee263"/>
+          <dt:HasPropertyRef dt:GUID="2c7f29b4-31d0-4c87-b3b2-30675841a02d"/>
+          <dt:HasPropertyRef dt:GUID="b1534251-3640-4ce4-ab58-7764e1a3abc8"/>
+          <dt:HasPropertyRef dt:GUID="df051cc2-fcb1-4a94-8445-0bf1e8ceb7f5"/>
+          <dt:HasPropertyRef dt:GUID="0892657c-9bcf-485a-913f-92cc5347f49c"/>
+          <dt:HasPropertyRef dt:GUID="06b144d2-817e-4aac-a584-126bf336f2c3"/>
+          <dt:HasPropertyRef dt:GUID="be1c0443-de2c-4ea2-81ee-db051f39e352"/>
+          <dt:HasPropertyRef dt:GUID="8fbfa7d8-fb02-438a-91d6-d9101279cf17"/>
+          <dt:HasPropertyRef dt:GUID="653a59fe-2606-4e07-adc4-ca455ea19afe"/>
+          <dt:HasPropertyRef dt:GUID="70154939-3aa7-4666-a15b-ad886fd7c6ba"/>
+          <dt:HasPropertyRef dt:GUID="e84eb11f-75d4-484b-919c-e7d8b561af8e"/>
+          <dt:HasPropertyRef dt:GUID="034f6918-d170-40ea-83a8-4945a062e1b5"/>
+          <dt:HasPropertyRef dt:GUID="192a8355-eba4-48d9-88db-0f7f1508dad6"/>
+          <dt:HasPropertyRef dt:GUID="5c8949fe-b048-4a70-9066-7cbb33229e04"/>
+          <dt:HasPropertyRef dt:GUID="2ce37c76-5ebd-4f10-8311-f670c6162175"/>
+          <dt:HasPropertyRef dt:GUID="acd10586-9927-43e3-a82e-24c99aa54af2"/>
+          </GroupOfProperties>
+          <GroupOfProperties dt:GUID="5cac3f77-fa5e-4a04-b938-e8e9c501c8cb" dateOfCreation="2026-04-09T08:00:00-03:00">
+            <dt:Name language="pt">D_Propriedades Geograficas</dt:Name>
+          <dt:HasPropertyRef dt:GUID="8ae4db0b-d225-4c66-935e-fe30b5022579"/>
+          <dt:HasPropertyRef dt:GUID="1824ffb2-ac21-4555-b5e4-1876068f2066"/>
+          <dt:HasPropertyRef dt:GUID="fef8e379-1a4f-4d69-80ac-cc98bfddb3ac"/>
+          </GroupOfProperties>
+          <GroupOfProperties dt:GUID="99fead11-c75c-4d92-b1b7-ab3c710e95f5" dateOfCreation="2026-04-09T08:00:00-03:00">
+            <dt:Name language="pt">E_Requisitos Específicos</dt:Name>
+          <dt:HasPropertyRef dt:GUID="6ee1c9a9-1eb8-4953-b31c-bead22372217"/>
+          <dt:HasPropertyRef dt:GUID="cef33229-dd54-440c-9419-3773f1525e9a"/>
+          <dt:HasPropertyRef dt:GUID="f672d76b-e6a2-45b8-b8d8-421534ad76d6"/>
+          <dt:HasPropertyRef dt:GUID="7c252dc0-e674-483c-bf6f-bfc6a52a6ce9"/>
+          <dt:HasPropertyRef dt:GUID="d8f5f417-368e-44e1-b8d8-4700cb39e383"/>
+          <dt:HasPropertyRef dt:GUID="05469916-a0eb-4bad-b1cf-e418e0d01d78"/>
+          <dt:HasPropertyRef dt:GUID="c971dc21-09cc-4dbf-a73d-a18f9eefefc0"/>
+          <dt:HasPropertyRef dt:GUID="628fde45-0daf-4708-9339-9a827ac63434"/>
+          </GroupOfProperties>
+          <GroupOfProperties dt:GUID="ffa45cd9-b56f-4981-a740-65b377019bbe" dateOfCreation="2026-04-09T08:00:00-03:00">
+            <dt:Name language="pt">F_Estimativa de Custos</dt:Name>
+          <dt:HasPropertyRef dt:GUID="8f64d607-15ea-455b-ae30-f2bb05310ae0"/>
+          <dt:HasPropertyRef dt:GUID="15aa45bf-fff6-4c5e-a07e-a192a2a7c7be"/>
+          <dt:HasPropertyRef dt:GUID="cea8db81-b07d-4911-8095-c5d66dfd42e7"/>
+          <dt:HasPropertyRef dt:GUID="448c0320-d145-43af-b35a-df42ffc1e31f"/>
+          <dt:HasPropertyRef dt:GUID="7ec4b5b9-8d51-405e-9484-acc37cb980eb"/>
+          </GroupOfProperties>
+          <GroupOfProperties dt:GUID="25e50b7a-2ebd-40ce-bf7c-f93fd4b41cab" dateOfCreation="2026-04-09T08:00:00-03:00">
+            <dt:Name language="pt">G_Sequencia Construtiva</dt:Name>
+          <dt:HasPropertyRef dt:GUID="411d2a6e-c8a7-468d-a666-a117d96f3104"/>
+          <dt:HasPropertyRef dt:GUID="a38b46c2-5c90-4c70-b14a-583dfdeb940f"/>
+          <dt:HasPropertyRef dt:GUID="a8b22d60-aa78-4d99-bfa6-aee31b9240d4"/>
+          <dt:HasPropertyRef dt:GUID="e07a3251-4b53-4cbf-b99e-40eb065bdfe3"/>
+          <dt:HasPropertyRef dt:GUID="7cbc0723-c82b-4839-861c-d76aee770b06"/>
+          </GroupOfProperties>
+          <GroupOfProperties dt:GUID="8d4ef9f6-0c1a-4e9e-a09d-9989bc197457" dateOfCreation="2026-04-09T08:00:00-03:00">
+            <dt:Name language="pt">H_Construcao</dt:Name>
+          <dt:HasPropertyRef dt:GUID="043bee35-e332-4fa2-b496-550bb7a301de"/>
+          <dt:HasPropertyRef dt:GUID="9fbea15c-e86f-45c7-b5b1-c8130f7d0a66"/>
+          <dt:HasPropertyRef dt:GUID="180e52f9-4778-4998-8bec-6a4fd2c9d470"/>
+          <dt:HasPropertyRef dt:GUID="23ce2f09-0ba2-4ba0-bdf9-5d521ce15b73"/>
+          <dt:HasPropertyRef dt:GUID="2560e46e-4a45-4147-b705-e412aec11be6"/>
+          </GroupOfProperties>
+          <GroupOfProperties dt:GUID="c47e17c0-867f-4c05-a95e-a66386d8ef85" dateOfCreation="2026-04-09T08:00:00-03:00">
+            <dt:Name language="pt">I_Gestao de Ativos</dt:Name>
+          <dt:HasPropertyRef dt:GUID="65d7e91d-765e-4959-82b6-ad25801fec6d"/>
+          <dt:HasPropertyRef dt:GUID="9132ac0c-ed73-4612-9425-ec67fa5a80d7"/>
+          <dt:HasPropertyRef dt:GUID="85093ec1-946b-4dac-a467-6fb9e30d6cc6"/>
+          <dt:HasPropertyRef dt:GUID="7dc2cac9-6899-4079-9b52-08d8c68526e0"/>
+          <dt:HasPropertyRef dt:GUID="29b7233f-669c-4c10-9897-74434b14e817"/>
+          <dt:HasPropertyRef dt:GUID="d6d36105-f0f7-4b02-bc0b-c48075f7562e"/>
+          </GroupOfProperties>
+
+        </GroupsOfProperties>
+
+      </AlphanumericalInformation>
+
+      <GeometricalInformation
+        dt:GUID="45fe1198-0ca4-4f96-b6e1-5613f0377381"
+        placeholder="false">
+
+        <Detail>
+          <ShapeAssembly>SingleObjectSingularShape</ShapeAssembly>
+          <ShapeRepresentation>OuterShellAsSingularShape</ShapeRepresentation>
+          <ShapeInfluence>
+            <InsideGeometry>NoInsideGeometry</InsideGeometry>
+            <Connections>ConnectionsAsPartOfShape</Connections>
+            <Openings>NoOpenings</Openings>
+            <OperatingAndClearanceZones>NoZones</OperatingAndClearanceZones>
+            <Features>FeaturesAsPartOfShape</Features>
+          </ShapeInfluence>
+        </Detail>
+
+        <Dimensionality>3D</Dimensionality>
+        <Appearance>RealisticAppearance</Appearance>
+        <ParametricBehaviour>NotRequested</ParametricBehaviour>
+
+        <Location>
+          <RelativeOrAbsolute>Absolute</RelativeOrAbsolute>
+        </Location>
+
+      </GeometricalInformation>
+
+    </SpecificationPerObjectType>
+
+  </Specification>
+
+</loin:LevelOfInformationNeed>
